@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1890ff</color>
+    <color name="primary_dark">#096dd9</color>
+    <color name="accent">#722ed1</color>
+    <color name="background_light">#f5f5f5</color>
+    <color name="background_dark">#1a1a2e</color>
+    <color name="card_light">#ffffff</color>
+    <color name="card_dark">#252540</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#999999</color>
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+    <color name="delete_red">#ff4d4f</color>
+    <color name="success_green">#52c41a</color>
+    <color name="warning_yellow">#faad14</color>
+    <color name="birthday">#eb2f96</color>
+    <color name="anniversary">#9254de</color>
+    <color name="deadline">#fa8c16</color>
+    <color name="reminder">#1890ff</color>
+    <color name="other_type">#8c8c8c</color>
+</resources>
